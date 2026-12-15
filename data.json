@@ -1,0 +1,36 @@
+{
+  "updated": "2026-12-15",
+  "note": "Statuses: available = on sale now; preorder = can be ordered now for delivery later; soon = listing expected but not yet confirmed. Links marked search open the shop's search for the book until a direct product page is found.",
+  "formats": [
+    {
+      "id": "ebook",
+      "name": "Ebook",
+      "detail": "Kindle, and EPUB for other e-readers · ISBN 978-1-0656317-1-2 · £7.99 / $9.99 / €9.57",
+      "shops": [
+        {"shop": "Amazon UK (Kindle)", "status": "available", "url": "https://amzn.eu/d/0cZ3BA9h", "search": false},
+        {"shop": "Amazon US (Kindle)", "status": "available", "url": "https://a.co/d/0hPcqRsd", "search": false},
+        {"shop": "Amazon Germany (Kindle)", "status": "available", "url": "https://amzn.eu/d/06n2U7Sv", "search": false},
+        {"shop": "Amazon Australia (Kindle)", "status": "available", "url": "https://amzn.asia/d/02NTSnC8", "search": false},
+        {"shop": "Kobo", "status": "soon", "url": "https://www.kobo.com/gb/en/search?query=9781065631712", "search": true},
+        {"shop": "Apple Books", "status": "soon", "url": "", "search": false}
+      ]
+    },
+    {
+      "id": "paperback",
+      "name": "Paperback",
+      "detail": "278 pages, 9 maps and 17 illustrations · ISBN 978-1-0656317-0-5 · £14.99 / $19.99 / €19.25",
+      "shops": [
+        {"shop": "Amazon UK", "status": "available", "url": "https://amzn.eu/d/05gY4pCv", "search": false},
+        {"shop": "Amazon US", "status": "available", "url": "https://a.co/d/06Q3xeW2", "search": false},
+        {"shop": "Amazon Germany", "status": "available", "url": "https://amzn.eu/d/0huNnwRM", "search": false},
+        {"shop": "Amazon Australia", "status": "available", "url": "https://amzn.asia/d/0ha9lyBj", "search": false},
+        {"shop": "Waterstones", "status": "preorder", "url": "https://www.waterstones.com/book/lose-not-a-moment/ian-bradley/9781065631705", "search": false},
+        {"shop": "Blackwell’s", "status": "soon", "url": "https://blackwells.co.uk/bookshop/product/9781065631705", "search": false},
+        {"shop": "Bookshop.org (UK)", "status": "soon", "url": "https://uk.bookshop.org/search?keywords=9781065631705", "search": true},
+        {"shop": "Bookshop.org (US)", "status": "soon", "url": "https://bookshop.org/search?keywords=9781065631705", "search": true},
+        {"shop": "Barnes & Noble", "status": "soon", "url": "https://www.barnesandnoble.com/s/9781065631705", "search": true},
+        {"shop": "Any bookshop, by ISBN", "status": "soon", "url": "", "search": false}
+      ]
+    }
+  ]
+}
