@@ -20,6 +20,7 @@
       "name": "Paperback",
       "detail": "278 pages, 9 maps and 17 illustrations · ISBN 978-1-0656317-0-5 · £14.99 / $19.99 / €19.25",
       "shops": [
+        {"shop": "Direct from the publisher (£, $, A$)", "status": "available", "url": "https://shop.ingramspark.com/b/084?params=UuSSsosGBegDQwx8kNnQ8lhEZvipCYj1YoB2PEzWq6b", "search": false},
         {"shop": "Amazon UK", "status": "available", "url": "https://amzn.eu/d/05gY4pCv", "search": false},
         {"shop": "Amazon US", "status": "available", "url": "https://a.co/d/06Q3xeW2", "search": false},
         {"shop": "Amazon Germany", "status": "available", "url": "https://amzn.eu/d/0huNnwRM", "search": false},
