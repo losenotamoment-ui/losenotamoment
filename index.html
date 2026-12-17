@@ -166,5 +166,15 @@ fetch('data.json',{cache:'no-store'}).then(r=>r.json()).then(data=>{
 }).catch(()=>{document.getElementById('when').textContent='Availability could not be loaded just now. The ebook is on Amazon Kindle; the paperback can be ordered from Amazon or any bookshop with ISBN 978-1-0656317-0-5.'});
 }
 </script>
+<script>
+// Count clicks on shop links as GoatCounter events, e.g. "Paperback – Amazon UK".
+document.getElementById('fmts').addEventListener('click',e=>{
+  const a=e.target.closest('a');if(!a)return;
+  const fmt=a.closest('.fmt')?.querySelector('h3')?.textContent||'';
+  const name=(fmt?fmt+' – ':'')+a.textContent;
+  try{window.goatcounter&&window.goatcounter.count({path:'shop: '+name,title:name,event:true})}catch(_){}
+});
+</script>
+<script data-goatcounter="https://losenotamoment.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
