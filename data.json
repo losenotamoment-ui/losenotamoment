@@ -28,7 +28,7 @@
         {"shop": "Blackwell’s", "status": "soon", "url": "https://blackwells.co.uk/bookshop/product/9781065631705", "search": false},
         {"shop": "Bookshop.org (UK)", "status": "soon", "url": "https://uk.bookshop.org/search?keywords=9781065631705", "search": true},
         {"shop": "Bookshop.org (US)", "status": "soon", "url": "https://bookshop.org/search?keywords=9781065631705", "search": true},
-        {"shop": "Barnes & Noble", "status": "soon", "url": "https://www.barnesandnoble.com/s/9781065631705", "search": true},
+        {"shop": "Barnes & Noble", "status": "available", "url": "https://www.barnesandnoble.com/w/lose-not-a-moment-ian-bradley/1152318928", "search": false},
         {"shop": "Any bookshop, by ISBN", "status": "soon", "url": "", "search": false}
       ]
     }
