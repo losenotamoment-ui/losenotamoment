@@ -28,11 +28,11 @@
         {"shop": "Waterstones", "status": "available", "url": "https://www.waterstones.com/book/lose-not-a-moment/ian-bradley/9781065631705", "search": false},
         {"shop": "Blackwell’s", "status": "available", "url": "https://blackwells.co.uk/bookshop/product/Lose-Not-a-Moment-by-Bradley-Ian/9781065631705", "search": false},
         {"shop": "Foyles", "status": "available", "url": "https://www.foyles.co.uk/book/lose-not-a-moment/ian-bradley/9781065631705", "search": false},
-        {"shop": "Hive", "status": "preorder", "url": "https://www.hive.co.uk/product/ian-bradley/lose-not-a-moment--a-readers-guide-to-the-historical-world-of-patrick-obrian/33915024", "search": false},
+        {"shop": "Hive", "status": "available", "url": "https://www.hive.co.uk/product/ian-bradley/lose-not-a-moment--a-readers-guide-to-the-historical-world-of-patrick-obrian/33915024", "search": false},
         {"shop": "Bookshop.org (UK)", "status": "soon", "url": "https://uk.bookshop.org/search?keywords=9781065631705", "search": true},
         {"shop": "Bookshop.org (US)", "status": "soon", "url": "https://bookshop.org/search?keywords=9781065631705", "search": true},
         {"shop": "Barnes & Noble", "status": "available", "url": "https://www.barnesandnoble.com/w/lose-not-a-moment-ian-bradley/1152318928", "search": false},
-        {"shop": "Any bookshop, by ISBN", "status": "soon", "url": "", "search": false}
+        {"shop": "Any bookshop, by ISBN", "status": "available", "url": "", "search": false}
       ]
     }
   ]
