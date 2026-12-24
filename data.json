@@ -11,6 +11,7 @@
         {"shop": "Amazon US (Kindle)", "status": "available", "url": "https://a.co/d/0hPcqRsd", "search": false},
         {"shop": "Amazon Germany (Kindle)", "status": "available", "url": "https://amzn.eu/d/06n2U7Sv", "search": false},
         {"shop": "Amazon Australia (Kindle)", "status": "available", "url": "https://amzn.asia/d/02NTSnC8", "search": false},
+        {"shop": "Amazon Canada (Kindle)", "status": "available", "url": "https://www.amazon.ca/dp/B0HW22JJJG", "search": false},
         {"shop": "Kobo", "status": "soon", "url": "https://www.kobo.com/gb/en/search?query=9781065631712", "search": true},
         {"shop": "Apple Books", "status": "soon", "url": "", "search": false}
       ]
@@ -25,6 +26,7 @@
         {"shop": "Amazon US", "status": "available", "url": "https://a.co/d/06Q3xeW2", "search": false},
         {"shop": "Amazon Germany", "status": "available", "url": "https://amzn.eu/d/0huNnwRM", "search": false},
         {"shop": "Amazon Australia", "status": "available", "url": "https://amzn.asia/d/0ha9lyBj", "search": false},
+        {"shop": "Amazon Canada", "status": "available", "url": "https://www.amazon.ca/dp/1065631707", "search": false},
         {"shop": "Waterstones", "status": "available", "url": "https://www.waterstones.com/book/lose-not-a-moment/ian-bradley/9781065631705", "search": false},
         {"shop": "Blackwell’s", "status": "available", "url": "https://blackwells.co.uk/bookshop/product/Lose-Not-a-Moment-by-Bradley-Ian/9781065631705", "search": false},
         {"shop": "Foyles", "status": "available", "url": "https://www.foyles.co.uk/book/lose-not-a-moment/ian-bradley/9781065631705", "search": false},
